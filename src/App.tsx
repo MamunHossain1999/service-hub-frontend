@@ -1,14 +1,9 @@
-
-import reactLogo from './assets/react.svg'
-import viteLogo from '/vite.svg'
-import './App.css'
-import { Button } from './components/ui/button'
-
-
+import reactLogo from "./assets/react.svg";
+import viteLogo from "/vite.svg";
+import "./App.css";
+import { Button } from "./components/ui/button";
 
 function App() {
-
-
   return (
     <>
       <div>
@@ -25,14 +20,13 @@ function App() {
         <Button>Button</Button>
         <Button variant="destructive">Button</Button>
       </div>
-      <div>
-      
-      </div>
+      <div></div>
       <p className="read-the-docs">
         Click on the Vite and React logos to learn more
       </p>
+      <h1>My Name is Mukit</h1>
     </>
-  )
+  );
 }
 
-export default App
+export default App;
